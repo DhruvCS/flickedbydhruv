@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flicked by Dhruv</title>
+<meta name="description" content="Photography by Dhruv. Flick through the photos, pick a package and book your shoot over Instagram.">
+<meta name="theme-color" content="#ff9fce">
+<meta property="og:title" content="Flicked by Dhruv">
+<meta property="og:description" content="Flick through the photos, pick a package, get flicked.">
+<meta property="og:image" content="https://flickedbydhruv.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flickedbydhruv.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="mark" href="#main">flickedbydhruv</a>
+  <nav aria-label="Main">
+    <a class="opt" href="#photos">Photos</a>
+    <a class="opt" href="#packages">Packages</a>
+    <a class="btn small" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="dot" cx="17.2" cy="6.8" r="1.2"/></svg><span>Instagram</span></a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <h1>Go on, give it a flick</h1>
+    <div class="stage">
+      <svg class="burst" viewBox="0 0 100 100" aria-hidden="true"><path d="M100.0 50.0L84.3 56.8L96.2 69.1L79.1 69.4L85.4 85.4L69.4 79.1L69.1 96.2L56.8 84.3L50.0 100.0L43.2 84.3L30.9 96.2L30.6 79.1L14.6 85.4L20.9 69.4L3.8 69.1L15.7 56.8L0.0 50.0L15.7 43.2L3.8 30.9L20.9 30.6L14.6 14.6L30.6 20.9L30.9 3.8L43.2 15.7L50.0 0.0L56.8 15.7L69.1 3.8L69.4 20.9L85.4 14.6L79.1 30.6L96.2 30.9L84.3 43.2Z"/></svg>
+      <!-- js/main.js fills this pile with the first six photos of the contact sheet below -->
+      <div class="pile" id="pile" tabindex="0" role="group" aria-label="Pile of photos. Press the left or right arrow key to flick to the next one.">
+        <figure class="print"><img src="photos/01-shades.svg" alt="Laughing person with big curly hair and round mirrored sunglasses" width="800" height="1000" draggable="false"><figcaption>Main character energy</figcaption></figure>
+      </div>
+      <button class="next" id="next" type="button">Flick it</button>
+    </div>
+    <div class="pitch">
+      <p>I’m Dhruv, and I take photos that look like the fun you were actually having. Flick through the pile, then let’s make one of you.</p>
+      <a class="btn" href="#packages">See the packages</a>
+      <a class="text" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">More on @flickedbydhruv</a>
+    </div>
+    <p class="sr" id="said" aria-live="polite"></p>
+  </section>
+
+  <section class="sheet" id="photos">
+    <div class="wrap">
+      <div class="head">
+        <h2>Circle the ones you love</h2>
+        <p>Tap your favourites and they’ll go in your message to me, so I know what you’re after. <span class="tbc">Sample drawings, real photos coming</span></p>
+      </div>
+      <!-- PHOTOS: put your files in /photos, then change src, alt and data-caption here -->
+      <ul class="frames" id="frames">
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="1">
+            <img src="photos/01-shades.svg" alt="Laughing person with big curly hair and round mirrored sunglasses" data-caption="Main character energy" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">1</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="2">
+            <img src="photos/02-caps.svg" alt="Graduation caps thrown into a sunset sky above raised hands" data-caption="Four years, one throw" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">2</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="3">
+            <img src="photos/03-disco.svg" alt="Mirror ball over a crowd with their arms up" data-caption="Nobody posed for this" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">3</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="4">
+            <img src="photos/04-goodboy.svg" alt="Happy dog with its tongue out in a field of daisies" data-caption="Sat still for one second" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">4</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="5">
+            <img src="photos/05-gig.svg" alt="Guitarist on stage in coloured lights above a crowd" data-caption="Third song, front row" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">5</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="6">
+            <img src="photos/06-lights.svg" alt="City skyline at night with trails of car lights" data-caption="Worth staying up for" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">6</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="7">
+            <img src="photos/07-cake.svg" alt="Birthday cake with five lit candles and confetti" data-caption="Blow first, cut later" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">7</span>
+          </button>
+        </li>
+        <li>
+          <button class="frame" type="button" aria-pressed="false" data-n="8">
+            <img src="photos/08-jump.svg" alt="Person jumping on a beach in front of the setting sun" data-caption="Take nine. Nailed it" width="800" height="1000" loading="lazy">
+            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
+            <span class="num">8</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="packs" id="packages">
+    <h2>How much fun are we having?</h2>
+    <p class="sub">Three sizes of shoot. <span class="tbc">Draft names and contents</span></p>
+    <!-- PACKAGES: edit names, contents and prices here. Names also appear in the booking form below. -->
+    <div class="trio">
+      <article class="pack quick">
+        <svg viewBox="0 0 300 260" aria-hidden="true"><g transform="rotate(-7 150 130)"><path d="M78 30H234V238H78Z" fill="#0d1b2e" opacity=".22"/><path d="M70 20H226V228H70Z" fill="#fff"/><image href="photos/04-goodboy.svg" x="82" y="32" width="132" height="150" preserveAspectRatio="xMidYMid slice"/></g></svg>
+        <h3>The Quick Flick</h3>
+        <p>A short, sharp shoot for one great picture of you.</p>
+        <ul><li>One person or a pair</li><li>One place</li><li>A small set of edited photos</li></ul>
+        <p class="price"><span class="tbc">Price to be confirmed</span></p>
+        <a class="btn" href="#book" data-pick="quick">Pick this one</a>
+      </article>
+      <article class="pack roll">
+        <svg viewBox="0 0 300 260" aria-hidden="true"><path d="M120 92H300V206H120Z" fill="#0d1b2e"/><path d="M132 104H300M132 194H300" stroke="#fff" stroke-width="9" stroke-dasharray="10 11"/>
+              <image href="photos/02-caps.svg" x="152" y="116" width="66" height="66" preserveAspectRatio="xMidYMid slice"/><image href="photos/03-disco.svg" x="226" y="116" width="74" height="66" preserveAspectRatio="xMidYMin slice"/>
+              <path d="M58 26H94V48H58Z" fill="#0d1b2e"/><path d="M24 58H128V222H24Z" fill="#ff3d1f"/><path d="M100 58H128V222H100Z" fill="#c92a10"/><path d="M24 104H128V150H24Z" fill="#fff"/><path d="M100 104H128V150H100Z" fill="#dfe3ea"/><path d="M34 58H44V222H34Z" fill="#ff8a75"/><path d="M16 46H136V64H16ZM16 214H136V232H16Z" fill="#0d1b2e"/><text x="76" y="138" font-family="Shrikhand,serif" font-size="30" text-anchor="middle" fill="#0d1b2e">fbd</text></svg>
+        <h3>The Full Roll</h3>
+        <p>Room to warm up, wander about and get the good weird ones.</p>
+        <ul><li>You and your favourite people</li><li>A couple of places or outfits</li><li>A bigger set of edited photos</li></ul>
+        <p class="price"><span class="tbc">Price to be confirmed</span></p>
+        <a class="btn" href="#book" data-pick="roll">Pick this one</a>
+      </article>
+      <article class="pack album">
+        <svg viewBox="0 0 300 260" aria-hidden="true"><path d="M14 62Q80 34 150 62Q220 34 286 62V232Q220 206 150 232Q80 206 14 232Z" fill="#0d1b2e"/><path d="M24 50Q90 26 150 54V220Q90 194 24 218Z" fill="#fff"/><path d="M276 50Q210 26 150 54V220Q210 194 276 218Z" fill="#e9ecf2"/><path d="M150 54Q138 48 126 45V209Q138 213 150 220Z" fill="#cfd5e0"/>
+              <image href="photos/08-jump.svg" x="40" y="58" width="80" height="128" preserveAspectRatio="xMidYMid slice"/><image href="photos/07-cake.svg" x="168" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/05-gig.svg" x="218" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/06-lights.svg" x="168" y="124" width="92" height="62" preserveAspectRatio="xMidYMax slice"/></svg>
+        <h3>The Whole Album</h3>
+        <p>The big day, start to finish, from first hug to last dance.</p>
+        <ul><li>Everyone who turns up</li><li>Wherever the day goes</li><li>The full story, edited</li></ul>
+        <p class="price"><span class="tbc">Price to be confirmed</span></p>
+        <a class="btn" href="#book" data-pick="album">Pick this one</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <form id="form">
+        <h2>Let’s get you flicked</h2>
+        <p>Answer three quick things and your message writes itself. Send it to me on Instagram and we’ll sort out the rest there.</p>
+        <fieldset>
+          <legend>Which package?</legend>
+          <div class="chips">
+          <label><input type="radio" name="pack" id="pack-quick" value="The Quick Flick"><span>The Quick Flick</span></label>
+          <label><input type="radio" name="pack" id="pack-roll" value="The Full Roll" checked><span>The Full Roll</span></label>
+          <label><input type="radio" name="pack" id="pack-album" value="The Whole Album"><span>The Whole Album</span></label>
+          <label><input type="radio" name="pack" id="pack-unsure" value=""><span>Help me choose</span></label>
+          </div>
+        </fieldset>
+        <div class="pair">
+          <label for="what">What are we shooting?
+            <input id="what" type="text" maxlength="80" placeholder="My graduation, my band, my dog" autocomplete="off"></label>
+          <label for="when">When?
+            <input id="when" type="text" maxlength="60" placeholder="A weekend in spring" autocomplete="off"></label>
+        </div>
+      </form>
+      <div class="dm">
+        <p class="to"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="dot" cx="17.2" cy="6.8" r="1.2"/></svg><span>To <b>@flickedbydhruv</b></span></p>
+        <p class="bubble" id="msg">Hi Dhruv! I’d love to book a shoot.</p>
+        <a class="btn" id="send" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">Copy and open Instagram</a>
+        <p class="hint" id="hint" role="status">Copies the message. Paste it in a DM to me.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="huge" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">@flickedbydhruv</a>
+  <p><span>© Dhruv Srivastava</span><a href="https://dhruv.cloud/">Looking for the engineer Dhruv? dhruv.cloud</a></p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
