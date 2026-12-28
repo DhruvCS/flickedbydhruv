@@ -86,6 +86,7 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 .pack h3{font-size:clamp(30px,3.3vw,50px)}
 .pack ul{margin:0;padding:0;list-style:none;width:100%;font-weight:600}
 .pack li{padding:9px 0;border-top:2px solid var(--navy)}
+.price{font:clamp(44px,4.6vw,68px)/1 var(--show)}
 .pack .btn{align-self:end}
 
 .book{background:var(--pink);padding:clamp(56px,8vw,112px) var(--gut)}

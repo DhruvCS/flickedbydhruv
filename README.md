@@ -4,12 +4,12 @@ Photography portfolio and booking page. Plain HTML, CSS and JavaScript with no b
 
 To see it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
-## Before going live
+## Changing things
 
-Everything still to be filled in has a dashed outline on the page and `class="tbc"` in `index.html`.
+The one thing still to fill in is the photos. Their note has a dashed outline on the page and `class="tbc"` in `index.html`; delete it once the real ones are in.
 
 - **Photos:** the drawings in `photos/` are stand-ins. Add real files (portrait 4:5, about 1200×1500, JPEG or WebP), then change `src`, `alt` and `data-caption` in the contact sheet in `index.html`. The first six also fill the pile at the top. The first photo is repeated in the hero, and the package artwork uses a few too, so search for `photos/` to catch them all.
-- **Packages:** names, contents and prices are drafts in the `packages` section. If you rename one, rename it in the booking form as well (`name="pack"`).
+- **Packages:** names, contents and prices live in the `packages` section. If you rename one, rename it in the booking form as well (`name="pack"`).
 - **Booking:** visitors write a message on the page, copy it and send it by Instagram DM. Nothing is stored or sent by the site.
 
 ## Files
