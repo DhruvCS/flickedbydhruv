@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Flicked by Dhruv</title>
+<meta name="description" content="Landscapes, cars, people and nights out, photographed by Dhruv.">
+<meta name="theme-color" content="#ff9fce">
+<meta property="og:title" content="Portfolio | Flicked by Dhruv">
+<meta property="og:description" content="Landscapes, cars, people and nights out.">
+<meta property="og:image" content="https://flickedbydhruv.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flickedbydhruv.com/portfolio.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="folio">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="mark" href="index.html">flickedbydhruv</a>
+  <nav aria-label="Main">
+    <a class="opt wide" href="index.html#packages">Packages</a>
+    <a class="opt" href="portfolio.html" aria-current="page">Portfolio</a>
+    <a class="btn small" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="dot" cx="17.2" cy="6.8" r="1.2"/></svg><span>Instagram</span></a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="intro">
+    <h1>Everything I point my camera at</h1>
+    <p>Big skies, fast cars, good people and late nights. Tap any photo to see it properly. <span class="tbc">Sample drawings, real photos coming</span></p>
+    <div class="filter" role="group" aria-label="Show">
+      <button type="button" data-show="all" aria-pressed="true">Everything</button>
+      <button type="button" data-show="landscapes" aria-pressed="false">Landscapes</button>
+      <button type="button" data-show="cars" aria-pressed="false">Cars</button>
+      <button type="button" data-show="people" aria-pressed="false">People</button>
+      <button type="button" data-show="nights" aria-pressed="false">Nights out</button>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO: one line per photo. Put files in photos/portfolio and set the real width and height,
+       so wide and tall photos both fit. data-kind is landscapes, cars, people or nights. -->
+  <ul class="wall" id="wall">
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-coast.svg" alt="Red car parked on a coast road at sunset" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-falls.svg" alt="Waterfall dropping into a blue pool between green hills" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-lake.svg" alt="Snow-capped mountains reflected in a still lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/01-shades.svg" alt="Laughing person with big curly hair and round mirrored sunglasses" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-night.svg" alt="Purple car with its headlights on in a neon-lit city" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="nights"><button type="button"><img src="photos/05-gig.svg" alt="Guitarist on stage in coloured lights above a crowd" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/08-jump.svg" alt="Person jumping on a beach in front of the setting sun" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-road.svg" alt="Straight desert road running to a low sun between red cliffs" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="nights"><button type="button"><img src="photos/06-lights.svg" alt="City skyline at night with trails of car lights" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-mirror.svg" alt="Sunset and a road reflected in a car’s side mirror" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/02-caps.svg" alt="Graduation caps thrown into a sunset sky above raised hands" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="nights"><button type="button"><img src="photos/03-disco.svg" alt="Mirror ball over a crowd with their arms up" width="800" height="1000" loading="lazy"></button></li>
+  </ul>
+
+  <section class="nudge">
+    <h2>Want to be in here?</h2>
+    <a class="btn" href="index.html#packages">See the packages</a>
+  </section>
+</main>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="big" src="photos/portfolio/car-coast.svg" alt="">
+  <div class="tools">
+    <button type="button" id="prev">Back</button>
+    <button type="button" id="fwd">Flick on</button>
+    <button type="button" id="shut">Close</button>
+  </div>
+</dialog>
+
+<footer>
+  <a class="huge" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">@flickedbydhruv</a>
+  <p><span>© Dhruv Srivastava</span><a href="https://dhruv.cloud/">Looking for the engineer Dhruv? dhruv.cloud</a></p>
+</footer>
+<script src="js/portfolio.js"></script>
+</body>
+</html>
