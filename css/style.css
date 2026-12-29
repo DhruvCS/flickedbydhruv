@@ -91,13 +91,12 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 .deal{display:grid;gap:14px;justify-items:start}
 
 .props{background:var(--creme);color:var(--ink);padding:clamp(56px,8vw,112px) 0 0}
-.props .head,.kit,.legal{max-width:1240px;margin-inline:auto;width:calc(100% - 2*var(--gut))}
+.props .head,.kit{max-width:1240px;margin-inline:auto;width:calc(100% - 2*var(--gut))}
 .props .head p{font-size:19px}
 .kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 28px}
 .kit h3{font-size:28px;margin-bottom:12px}
 .kit ul{list-style:none;margin:0;padding:0;font-weight:600}
 .kit li{padding:9px 0;border-top:2px solid var(--ink)}
-.legal{margin-top:28px;font-size:16px}
 .shelf{display:block;width:100%;height:clamp(230px,27vw,400px);margin-top:20px}
 
 .book{padding:clamp(56px,8vw,112px) var(--gut)}
