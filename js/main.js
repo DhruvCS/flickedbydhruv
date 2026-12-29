@@ -93,10 +93,12 @@
     $('says').hidden = !$('extra-poster').checked;
     const poster = $('poster').value.trim();
     if (poster && $('extra-poster').checked) out.push(`For the poster: ${poster}.`);
-    if (what) out.push(`We’re celebrating: ${what}.`);
+    if (what) out.push(`The occasion: ${what}.`);
     if (when) out.push(`When: ${when}.`);
     if (loved.length) out.push(`I circled ${loved.length > 1 ? 'photos' : 'photo'} ${list(loved)} on your site.`);
-    $('msg').textContent = out.join(' ');
+    const text = out.join(' ');
+    $('msg').textContent = text;
+    $('mail').href = 'mailto:' + $('mail').textContent + '?subject=' + encodeURIComponent('Booking a shoot') + '&body=' + encodeURIComponent(text);
   };
   $('frames').addEventListener('click', e => {
     const b = e.target.closest('.frame');

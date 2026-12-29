@@ -13,7 +13,7 @@ The one thing still to fill in is the photos. Their note has a dashed outline on
 - **Packages:** names, contents and prices live in the `packages` section. If you rename one, rename it in the booking form as well (`name="pack"`).
 - **Add-ons:** the extras in the booking form (`name="extra"`). Each price is written twice, on the card and in the `value` that goes in the message. The cap toss video has no price yet.
 - **Props:** the bring-your-own list is in the `props` section.
-- **Booking:** visitors write a message on the page, copy it and send it by Instagram DM. Nothing is stored or sent by the site.
+- **Booking:** visitors write a message on the page, then copy it into an Instagram DM or email it to photo@flickedbydhruv.com. Nothing is stored or sent by the site.
 
 ## Files
 

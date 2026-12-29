@@ -91,6 +91,11 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 .price{font:clamp(44px,4.6vw,68px)/1 var(--show)}
 .pack .btn{align-self:end}
 
+.custom{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) auto;gap:20px 4vw;align-items:center;max-width:1240px;margin:auto;padding:clamp(40px,5vw,72px) var(--gut)}
+.custom h3{font-size:clamp(32px,3.8vw,54px);margin-bottom:14px}
+.custom div>p:not(.price){font-size:19px;max-width:32em}
+.deal{display:grid;gap:14px;justify-items:start}
+
 .props{background:var(--creme);color:var(--ink);padding:clamp(56px,8vw,112px) 0 0}
 .props .head,.kit,.legal{max-width:1240px;margin-inline:auto;width:calc(100% - 2*var(--gut))}
 .props .head p{font-size:19px}
@@ -155,6 +160,8 @@ footer p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px
   .head,.book .wrap,.pair{grid-template-columns:minmax(0,1fr)}
   .frames{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut)}
   .dm{position:static}
+  .custom{grid-template-columns:minmax(0,1fr)}
+  .custom svg{max-width:260px}
   .trio,.extras{grid-template-columns:minmax(0,1fr)}
   .extras label:nth-child(n){grid-column:auto}
   .kit{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
@@ -201,4 +208,8 @@ dialog::backdrop{background:var(--black)}
   nav .btn.small{padding:8px 11px}
   .wall{--row:44vw;gap:10px}
   .wall li{max-width:none}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .custom{grid-template-columns:minmax(0,1fr) auto}
+  .custom svg{display:none}
 }
