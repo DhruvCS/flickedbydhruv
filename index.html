@@ -31,84 +31,47 @@
     <h1>You did it, grad!</h1>
     <div class="stage">
       <svg class="burst" viewBox="0 0 100 100" aria-hidden="true"><path d="M100.0 50.0L84.3 56.8L96.2 69.1L79.1 69.4L85.4 85.4L69.4 79.1L69.1 96.2L56.8 84.3L50.0 100.0L43.2 84.3L30.9 96.2L30.6 79.1L14.6 85.4L20.9 69.4L3.8 69.1L15.7 56.8L0.0 50.0L15.7 43.2L3.8 30.9L20.9 30.6L14.6 14.6L30.6 20.9L30.9 3.8L43.2 15.7L50.0 0.0L56.8 15.7L69.1 3.8L69.4 20.9L85.4 14.6L79.1 30.6L96.2 30.9L84.3 43.2Z"/></svg>
-      <!-- js/main.js fills this pile with the first six photos of the contact sheet below -->
+      <!-- THE PILE: the first photo is on top. Use 4:5 crops from photos/home -->
       <div class="pile" id="pile" tabindex="0" role="group" aria-label="Pile of photos. Press the left or right arrow key to flick to the next one.">
         <figure class="print"><img src="photos/home/dsc00303-2.webp" alt="Graduate in a red dress and white stole in front of a fountain and the UT Tower" width="960" height="1200" draggable="false"><figcaption>Officially done</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc01096.webp" alt="Smiling graduate in a suit, sunglasses and gold stole making the hook ’em sign in front of a fountain and the UT Tower" width="960" height="1200" draggable="false"><figcaption>Suited, stoled, sorted</figcaption></figure>
+        <figure class="print"><img src="photos/home/grad-party-pair.webp" alt="Two smiling graduates in floral dresses and gold Texas stoles" width="960" height="1200" draggable="false"><figcaption>We made it!</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc8404.webp" alt="Four friends in bright lehengas in front of gold and red drapes" width="960" height="1200" draggable="false"><figcaption>Dressed for it</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc9697.webp" alt="Portrait of a woman with long dark hair by the lake with the Austin skyline behind" width="960" height="1200" draggable="false"><figcaption>Main character energy</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc8370.webp" alt="Dancers in kurtas mid-move on a stage lit in orange" width="960" height="1200" draggable="false"><figcaption>Full send</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc9505.webp" alt="Man in sunglasses leaning on the back of a white Lotus" width="960" height="1200" draggable="false"><figcaption>Ride’s here</figcaption></figure>
+        <figure class="print"><img src="photos/home/dsc6136.webp" alt="Person sitting on the edge of a cliff above the Grand Canyon" width="960" height="1200" draggable="false"><figcaption>Nice view up there</figcaption></figure>
       </div>
       <button class="next" id="next" type="button">Flick it</button>
     </div>
     <div class="pitch">
-      <p>Congratulations! All those late nights, and now you get the cap, the gown and the bragging rights. I’m Dhruv, and I’ll make sure the photos are as good as the feeling.</p>
+      <p>Congratulations! All those late nights, and now you get the cap, the gown and the bragging rights. I’m Dhruv, your photographer, and I’ll make sure to capture the moment and the feeling!</p>
       <a class="btn" href="#packages">See the packages</a>
-      <a class="text" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">More on @flickedbydhruv</a>
+      <a class="text" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">More on Instagram @FlickedByDhruv</a>
     </div>
     <p class="sr" id="said" aria-live="polite"></p>
   </section>
 
-  <section class="sheet" id="photos">
+  <section class="recents" id="photos">
     <div class="wrap">
       <div class="head">
-        <h2>Circle the ones you love</h2>
-        <p>Tap your favourites and they’ll go in your message to me, so I know what you’re after.</p>
+        <h2>Fresh off my camera roll</h2>
+        <p>Here are some of my recents. Grads, good friends, loud nights and a few fast cars.</p>
       </div>
-      <!-- PHOTOS: put your files in /photos, then change src, alt and data-caption here -->
-      <ul class="frames" id="frames">
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="1">
-            <img src="photos/home/dsc00303-2.webp" alt="Graduate in a red dress and white stole in front of a fountain and the UT Tower" data-caption="Officially done" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">1</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="2">
-            <img src="photos/home/dsc01096.webp" alt="Smiling graduate in a suit, sunglasses and gold stole making the hook ’em sign in front of a fountain and the UT Tower" data-caption="Suited, stoled, sorted" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">2</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="3">
-            <img src="photos/home/dsc8404.webp" alt="Four friends in bright lehengas in front of gold and red drapes" data-caption="Dressed for it" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">3</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="4">
-            <img src="photos/home/dsc6136.webp" alt="Person sitting on the edge of a cliff above the Grand Canyon" data-caption="Nice view up there" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">4</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="5">
-            <img src="photos/home/dsc9697.webp" alt="Portrait of a woman with long dark hair by the lake with the Austin skyline behind" data-caption="Main character energy" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">5</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="6">
-            <img src="photos/home/dsc00352-2.webp" alt="Graduate standing on the edge of a fountain with the UT Tower behind" data-caption="Fountain’s all yours" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">6</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="7">
-            <img src="photos/home/dsc8370.webp" alt="Dancers in kurtas mid-move on a stage lit in orange" data-caption="Full send" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">7</span>
-          </button>
-        </li>
-        <li>
-          <button class="frame" type="button" aria-pressed="false" data-n="8">
-            <img src="photos/home/dsc9505.webp" alt="Man in sunglasses leaning on the back of a white Lotus" data-caption="Ride’s here" width="960" height="1200" loading="lazy">
-            <svg class="circle" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 7C24 1 5 24 6 52C7 82 30 96 54 94C82 92 96 70 94 45C92 20 70 5 38 10"/></svg>
-            <span class="num">8</span>
-          </button>
-        </li>
+      <!-- COLLAGE: --x, --y and --w place each photo on the board and --r tilts it. The --m ones do the same on phones. -->
+      <ul class="collage">
+        <li class="bare" style="--x:0%;--y:0.9%;--w:47%;--r:-1.5deg;--mx:0%;--my:0%;--mw:100%;--mr:-1deg"><img src="photos/portfolio/dsc01096.webp" alt="Smiling graduate in a suit, sunglasses and gold stole making the hook ’em sign in front of a fountain and the UT Tower" width="1200" height="675" loading="lazy"></li>
+        <li class="print" style="--x:44%;--y:3.5%;--w:24%;--r:3deg;--mx:1%;--my:13.5%;--mw:47%;--mr:-4deg"><img src="photos/home/dsc00303-2.webp" alt="Graduate in a red dress and white stole in front of a fountain and the UT Tower" width="960" height="1200" loading="lazy"></li>
+        <li class="bare" style="--x:67%;--y:0%;--w:33%;--r:-1deg;--mx:45%;--my:16.7%;--mw:55%;--mr:2deg"><img src="photos/portfolio/dsc5021.webp" alt="Red Honda NSX with a carbon bonnet and white wheels at a car show" width="1200" height="800" loading="lazy"></li>
+        <li class="print" style="--x:1%;--y:23.4%;--w:25%;--r:-4deg;--mx:50%;--my:26%;--mw:48%;--mr:4deg"><img src="photos/home/dsc8404.webp" alt="Four friends in bright lehengas in front of gold and red drapes" width="960" height="1200" loading="lazy"></li>
+        <li class="bare" style="--x:24%;--y:31.2%;--w:45%;--r:1deg;--mx:0%;--my:44.1%;--mw:100%;--mr:1deg"><img src="photos/portfolio/austin-night.webp" alt="Austin skyline lit up at night and reflected in the lake" width="1200" height="704" loading="lazy"></li>
+        <li class="print" style="--x:71%;--y:20.8%;--w:27%;--r:3deg;--mx:2%;--my:57.1%;--mw:49%;--mr:-3deg"><img src="photos/home/dsc9697.webp" alt="Portrait of a woman with long dark hair by the lake with the Austin skyline behind" width="960" height="1200" loading="lazy"></li>
+        <li class="bare" style="--x:3%;--y:52.9%;--w:23%;--r:2deg;--mx:2%;--my:28.8%;--mw:45%;--mr:-2deg"><img src="photos/portfolio/dsc8370.webp" alt="Dancers in kurtas mid-move on a stage lit in orange" width="800" height="1200" loading="lazy"></li>
+        <li class="bare" style="--x:24%;--y:56.4%;--w:35%;--r:-2deg;--mx:43%;--my:60.8%;--mw:57%;--mr:2deg"><img src="photos/portfolio/dsc9505.webp" alt="Man in sunglasses leaning on the back of a white Lotus" width="1200" height="800" loading="lazy"></li>
+        <li class="bare" style="--x:61%;--y:52.9%;--w:39%;--r:1.5deg;--mx:40%;--my:72%;--mw:60%;--mr:-1.5deg"><img src="photos/portfolio/dsc6136.webp" alt="Person sitting on the edge of a cliff above the Grand Canyon" width="1200" height="800" loading="lazy"></li>
+        <li class="print" style="--x:44%;--y:69%;--w:25%;--r:4deg;--mx:3%;--my:76.1%;--mw:54%;--mr:3deg"><img src="photos/portfolio/grad-party-friends.webp" alt="Three friends smiling together, the one in the middle in a gold Texas stole" width="1200" height="989" loading="lazy"></li>
+        <li class="bare" style="--x:8%;--y:82%;--w:29%;--r:-2deg;--mx:24%;--my:94.6%;--mw:58%;--mr:-2deg"><img src="photos/portfolio/dsc5447.webp" alt="Turquoise cove and a winding coast road seen from under a tree" width="1200" height="800" loading="lazy"></li>
+        <li class="bare" style="--x:67%;--y:79%;--w:31%;--r:-2deg;--mx:50%;--my:85.2%;--mw:50%;--mr:1.5deg"><img src="photos/portfolio/dsc9853.webp" alt="Three friends in brown formalwear by the lake" width="1200" height="800" loading="lazy"></li>
       </ul>
       <p class="more"><a class="btn" href="portfolio.html">See the full portfolio</a></p>
     </div>
@@ -116,14 +79,14 @@
 
   <section class="packs" id="packages">
     <h2>How big are we celebrating?</h2>
-    <p class="sub">Three ways to mark the day you’ve been working towards. Every photo you get is edited by me.</p>
+    <p class="sub">Many ways to mark the day you’ve been working towards, tailored just for you. Every single photo is hand edited and comes with retouches!</p>
     <!-- PACKAGES: edit names, contents and prices here. Names also appear in the booking form below. -->
     <div class="trio">
       <article class="pack quick">
         <svg viewBox="0 0 300 260" aria-hidden="true"><g transform="rotate(-7 150 130)"><path d="M78 30H234V238H78Z" fill="#000" opacity=".22"/><path d="M70 20H226V228H70Z" fill="#fff"/><image href="photos/home/dsc00303-2.webp" x="82" y="32" width="132" height="150" preserveAspectRatio="xMidYMid slice"/></g></svg>
         <h3>The Quick Flick</h3>
         <p>Cap on, gown on, done. Great pictures of the graduate, without the long shoot.</p>
-        <ul><li>30 minutes</li><li>One or two people, one spot</li><li>Cap toss</li><li>15 edited photos</li></ul>
+        <ul><li>30 minutes</li><li>One or two people</li><li>One location</li><li>15 edited photos</li></ul>
         <p class="price">$125</p>
         <a class="btn" href="#book" data-pick="quick">Pick this one</a>
       </article>
@@ -133,16 +96,16 @@
               <path d="M58 26H94V48H58Z" fill="#f7ecd6"/><path d="M24 58H128V222H24Z" fill="#bf5700"/><path d="M100 58H128V222H100Z" fill="#8f4100"/><path d="M24 104H128V150H24Z" fill="#f7ecd6"/><path d="M100 104H128V150H100Z" fill="#dccba8"/><path d="M34 58H44V222H34Z" fill="#e58a3f"/><path d="M16 46H136V64H16ZM16 214H136V232H16Z" fill="#f7ecd6"/><text x="76" y="138" font-family="Shrikhand,serif" font-size="30" text-anchor="middle" fill="#000">fbd</text></svg>
         <h3>The Full Roll</h3>
         <p>Bring your favourite people and make a proper celebration of it.</p>
-        <ul><li>90 minutes</li><li>Up to five people, two spots or outfits</li><li>Cap toss</li><li>35 edited photos</li></ul>
+        <ul><li>90 minutes</li><li>Up to five people</li><li>Two locations</li><li>35 edited photos</li></ul>
         <p class="price">$300</p>
         <a class="btn" href="#book" data-pick="roll">Pick this one</a>
       </article>
       <article class="pack album">
         <svg viewBox="0 0 300 260" aria-hidden="true"><path d="M14 62Q80 34 150 62Q220 34 286 62V232Q220 206 150 232Q80 206 14 232Z" fill="#000"/><path d="M24 50Q90 26 150 54V220Q90 194 24 218Z" fill="#fff"/><path d="M276 50Q210 26 150 54V220Q210 194 276 218Z" fill="#e9ecf2"/><path d="M150 54Q138 48 126 45V209Q138 213 150 220Z" fill="#cfd5e0"/>
-              <image href="photos/home/dsc00352-2.webp" x="40" y="58" width="80" height="128" preserveAspectRatio="xMidYMid slice"/><image href="photos/home/dsc8410.webp" x="168" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/home/dsc8404.webp" x="218" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/portfolio/dsc9853.webp" x="168" y="124" width="92" height="62" preserveAspectRatio="xMidYMax slice"/></svg>
+              <image href="photos/home/grad-party-pair.webp" x="40" y="58" width="80" height="128" preserveAspectRatio="xMidYMid slice"/><image href="photos/home/dsc8410.webp" x="168" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/home/dsc8404.webp" x="218" y="58" width="42" height="58" preserveAspectRatio="xMidYMid slice"/><image href="photos/portfolio/dsc9853.webp" x="168" y="124" width="92" height="62" preserveAspectRatio="xMidYMax slice"/></svg>
         <h3>The Whole Album</h3>
         <p>The big moments of your graduation day, with everyone who got you there.</p>
-        <ul><li>3 hours</li><li>Everyone who turns up, wherever it goes</li><li>Cap toss</li><li>70 edited photos</li></ul>
+        <ul><li>3 hours</li><li>Everyone who turns up</li><li>Wherever the day takes us</li><li>70 edited photos</li></ul>
         <p class="price">$600</p>
         <a class="btn" href="#book" data-pick="album">Pick this one</a>
       </article>
@@ -164,30 +127,30 @@
   <section class="props" id="props">
     <div class="head">
       <h2>Bring your own props</h2>
-      <p>If it’s part of your story, bring it. Props are free in every package. No time to shop? Add the <a href="#book">bouquet and sparkling juice</a> and I’ll bring both for $40.</p>
+      <p>If it’s part of your story, bring it. Props are free in every package. No time to shop? Add the <a href="#book">bouquet and sparkling juice</a> and I’ll bring both.</p>
     </div>
     <div class="kit">
-      <div><h3>To pop and pour</h3><ul><li>Champagne, sparkling cider or whiskey</li><li>Nice glasses to clink</li><li>Biodegradable confetti poppers, where the spot allows them</li></ul></div>
-      <div><h3>To wear</h3><ul><li>Your cap, decorated</li><li>Stole, cords and medals</li><li>Leis or money leis</li></ul></div>
+      <div><h3>To pop and pour</h3><ul><li>Champagne, sparkling cider or whiskey</li><li>Nice glasses to clink</li><li>Biodegradable confetti poppers</li></ul></div>
+      <div><h3>To wear</h3><ul><li>Your cap, decorated</li><li>Stole, cords and medals</li><li>Leis</li></ul></div>
       <div><h3>To hold or hug</h3><ul><li>A bouquet</li><li>A sign with your major or what’s next</li><li>Your parents, your pet, your roommates</li></ul></div>
       <div><h3>From your major</h3><ul><li>Stethoscope, scrubs or white coat</li><li>Hard hat and blueprints</li><li>Lab goggles, a gavel or a clapperboard</li><li>Paint palette, instrument or stickered laptop</li></ul></div>
     </div>
-    <p class="legal">Champagne, whiskey and any other alcohol are only for grads 21 and over. Cider and juice pop just as well.</p>
+    <p class="legal">Champagne, whiskey and any other alcohol are only for grads 21 and over. Cider and juice pop just as well!</p>
     <svg class="shelf" viewBox="0 0 1200 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 300H1200V330H0Z" fill="#000"/><g transform="translate(40 0)"><path d="M0 190H170V300H0Z" fill="#000"/><path d="M0 180L164 138L170 160L6 202Z" fill="#000"/><path d="M28 173L52 167L62 188L38 194ZM78 160L102 154L112 175L88 181ZM128 147L150 142L160 162L138 168Z" fill="#f7ecd6"/><path d="M16 222H154M16 250H154M16 276H90" stroke="#f7ecd6" stroke-width="5"/></g><g transform="translate(245 0)"><path d="M10 230Q0 160 80 158Q165 160 160 236Q156 300 100 300Q74 298 82 272Q86 250 56 262Q16 274 10 230Z" fill="#b8763c"/><circle cx="46" cy="212" r="15" fill="#e8622a"/><circle cx="82" cy="190" r="15" fill="#ffcf5c"/><circle cx="122" cy="206" r="15" fill="#3f7a4a"/><circle cx="130" cy="246" r="14" fill="#fff"/><path d="M150 300L190 130" stroke="#000" stroke-width="8"/><path d="M184 136L198 140L206 98Q190 110 184 136Z" fill="#bf5700"/></g><g transform="translate(440 0)"><path d="M10 278Q8 178 100 172Q192 178 190 278Z" fill="#ffb52e"/><path d="M130 176Q192 192 190 278H140Q148 220 130 176Z" fill="#e0901a"/><path d="M80 166H120V278H80Z" fill="#ffcf5c"/><path d="M-6 274H206Q212 300 196 300H4Q-12 300 -6 274Z" fill="#ffb52e"/><path d="M-6 288H208Q206 300 196 300H4Q-6 300 -6 288Z" fill="#e0901a"/></g><g transform="translate(655 0)"><path d="M30 70H54V130Q58 156 78 172V300H6V172Q26 156 30 130Z" fill="#1d4a2f"/><path d="M42 70H54V130Q58 156 78 172V300H54V172Q42 150 42 130Z" fill="#133421"/><path d="M26 52H58V116Q42 126 26 116Z" fill="#ffcf5c"/><path d="M6 202H78V262H6Z" fill="#fff"/><circle cx="42" cy="232" r="17" fill="#bf5700"/><path d="M98 170H138Q142 236 118 240Q94 236 98 170Z" fill="#fff"/><path d="M99 192H137Q138 232 118 234Q98 232 99 192Z" fill="#ffcf5c"/><path d="M118 238V296M100 297H136" stroke="#000" stroke-width="5"/></g><g transform="translate(815 0)" fill="none" stroke-linecap="round"><path d="M30 96Q22 190 72 200Q122 190 114 96M72 200V240Q74 290 120 286Q164 282 156 226" stroke="#000" stroke-width="12"/><path d="M30 96L42 78M114 96L102 78" stroke="#8a7d66" stroke-width="10"/><circle cx="156" cy="206" r="25" fill="#bf5700" stroke="#000" stroke-width="8"/><circle cx="156" cy="206" r="9" fill="#f7ecd6"/></g><g transform="translate(1010 0)"><path d="M74 200H88V300H74Z" fill="#8a5a2c"/><path d="M0 92L160 80L164 204L4 214Z" fill="#bf5700"/><text transform="translate(82 144) rotate(-4)" font-family="Shrikhand,serif" font-size="33" text-anchor="middle" fill="#fff"><tspan x="0">Hire me</tspan><tspan x="0" dy="38">maybe?</tspan></text></g></svg>
   </section>
 
   <section class="book" id="book">
     <div class="wrap">
       <form id="form">
-        <h2>Let’s get you flicked</h2>
-        <p>Pick your package and extras and your message writes itself. Send it to me on Instagram or by email and we’ll sort out the rest there.</p>
+        <h2>Let’s get you flicked!</h2>
+        <p>Pick your package and extras and head on over to Instagram. Send me a DM or an email and let’s chat about your upcoming shoot!</p>
         <fieldset>
           <legend>Which package?</legend>
           <div class="chips">
           <label><input type="radio" name="pack" id="pack-quick" value="The Quick Flick"><span>The Quick Flick</span></label>
           <label><input type="radio" name="pack" id="pack-roll" value="The Full Roll" checked><span>The Full Roll</span></label>
           <label><input type="radio" name="pack" id="pack-album" value="The Whole Album"><span>The Whole Album</span></label>
-          <label><input type="radio" name="pack" id="pack-custom" value="a custom shoot ($200/hr)"><span>Custom shoot</span></label>
+          <label><input type="radio" name="pack" id="pack-custom" value="a custom shoot"><span>Custom shoot</span></label>
           <label><input type="radio" name="pack" id="pack-unsure" value=""><span>Help me choose</span></label>
           </div>
         </fieldset>
@@ -195,11 +158,11 @@
           <legend>Add a little extra?</legend>
           <!-- ADD-ONS: the value is what goes in the booking message -->
           <div class="extras">
-          <label><input type="checkbox" name="extra" id="extra-film" value="5 digital film photos ($50)"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M8 34H112V92H8Z" fill="#bf5700"/><path d="M8 34H112V48H8ZM8 80H112V92H8Z" fill="#000"/><path d="M26 22H58V34H26ZM80 26H98V34H80Z" fill="#8a7d66"/><circle cx="60" cy="63" r="27" fill="#000" stroke="#8a7d66" stroke-width="4"/><circle cx="60" cy="63" r="16" fill="#5b4a8a"/><circle cx="54" cy="57" r="5" fill="#f7ecd6"/><path d="M90 38H104V45H90Z" fill="#f7ecd6"/></svg><b>Digital film photos</b><span>Soft, warm and a little hazy. Shot digitally with an old film look.</span><span class="cost">$50 for 5</span><span class="state" aria-hidden="true"></span></span></label>
-          <label><input type="checkbox" name="extra" id="extra-instant" value="10 Fuji instant prints ($50)"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><g transform="rotate(-10 40 58)"><path d="M12 14H66V96H12Z" fill="#fff" stroke="#8a7d66" stroke-width="2"/><image href="photos/home/dsc00303-2.webp" x="18" y="20" width="42" height="56" preserveAspectRatio="xMidYMid slice"/></g><g transform="rotate(9 80 58)"><path d="M54 14H108V96H54Z" fill="#fff" stroke="#8a7d66" stroke-width="2"/><image href="photos/home/dsc01096.webp" x="60" y="20" width="42" height="56" preserveAspectRatio="xMidYMid slice"/></g></svg><b>Fuji instant prints</b><span>Real little prints, a lot like Polaroids, to hold on the day.</span><span class="cost">$50 for 10</span><span class="state" aria-hidden="true"></span></span></label>
-          <label><input type="checkbox" name="extra" id="extra-video" value="cap toss video"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M6 22H114V90H6Z" fill="#000" stroke="#8a7d66" stroke-width="3"/><svg x="12" y="28" width="96" height="56" viewBox="0 12 96 56"><image href="photos/02-caps.svg" width="96" height="120"/></svg><circle cx="60" cy="56" r="19" fill="#f7ecd6"/><path d="M54 46L71 56L54 66Z" fill="#bf5700"/></svg><b>Cap toss video</b><span>The throw, the cheer and the scramble to find your cap.</span><span class="cost">Ask for price</span><span class="state" aria-hidden="true"></span></span></label>
-          <label><input type="checkbox" name="extra" id="extra-bouquet" value="bouquet and sparkling juice ($40)"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><g transform="translate(-18 0)"><path d="M60 104L30 52Q60 34 90 52Z" fill="#fff"/><path d="M60 104L90 52Q80 44 68 43Z" fill="#dccba8"/><circle cx="47.3" cy="42.0" r="7.5" fill="#ffb14d"/><circle cx="42.6" cy="50.1" r="7.5" fill="#ffb14d"/><circle cx="33.4" cy="50.1" r="7.5" fill="#ffb14d"/><circle cx="28.7" cy="42.0" r="7.5" fill="#ffb14d"/><circle cx="33.3" cy="33.9" r="7.5" fill="#ffb14d"/><circle cx="42.6" cy="33.9" r="7.5" fill="#ffb14d"/><circle cx="38" cy="42" r="6.0" fill="#bf5700"/><circle cx="91.3" cy="42.0" r="7.5" fill="#e8622a"/><circle cx="86.7" cy="50.1" r="7.5" fill="#e8622a"/><circle cx="77.3" cy="50.1" r="7.5" fill="#e8622a"/><circle cx="72.7" cy="42.0" r="7.5" fill="#e8622a"/><circle cx="77.3" cy="33.9" r="7.5" fill="#e8622a"/><circle cx="86.7" cy="33.9" r="7.5" fill="#e8622a"/><circle cx="82" cy="42" r="6.0" fill="#8a2f00"/><circle cx="69.9" cy="28.0" r="8.0" fill="#fff"/><circle cx="65.0" cy="36.6" r="8.0" fill="#fff"/><circle cx="55.0" cy="36.6" r="8.0" fill="#fff"/><circle cx="50.1" cy="28.0" r="8.0" fill="#fff"/><circle cx="55.0" cy="19.4" r="8.0" fill="#fff"/><circle cx="65.0" cy="19.4" r="8.0" fill="#fff"/><circle cx="60" cy="28" r="6.4" fill="#ffcf5c"/><circle cx="69.3" cy="54.0" r="7.5" fill="#ffb14d"/><circle cx="64.7" cy="62.1" r="7.5" fill="#ffb14d"/><circle cx="55.4" cy="62.1" r="7.5" fill="#ffb14d"/><circle cx="50.7" cy="54.0" r="7.5" fill="#ffb14d"/><circle cx="55.3" cy="45.9" r="7.5" fill="#ffb14d"/><circle cx="64.7" cy="45.9" r="7.5" fill="#ffb14d"/><circle cx="60" cy="54" r="6.0" fill="#bf5700"/></g><path d="M88 14H98V38Q100 50 107 58V104H79V58Q86 50 88 38Z" fill="#3f7a4a"/><path d="M86 8H100V28H86Z" fill="#ffcf5c"/><path d="M79 66H107V88H79Z" fill="#fff"/><circle cx="93" cy="77" r="7" fill="#bf5700"/></svg><b>Bouquet and sparkling juice</b><span>I buy both and bring them along, so all you carry is your cap.</span><span class="cost">$40</span><span class="state" aria-hidden="true"></span></span></label>
-          <label><input type="checkbox" name="extra" id="extra-poster" value="custom poster ($15)"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M26 8H94V102H26Z" fill="#bf5700" stroke="#8a7d66" stroke-width="2"/><path d="M60 22L88 33L60 44L32 33Z" fill="#000"/><path d="M46 40V49Q60 57 74 49V40L60 46Z" fill="#000"/><text x="60" y="73" font-family="Shrikhand,serif" font-size="15" text-anchor="middle" fill="#f7ecd6">Your</text><text x="60" y="88" font-family="Shrikhand,serif" font-size="15" text-anchor="middle" fill="#f7ecd6">name</text></svg><b>Custom poster</b><span>Your name, a quote, your major, school, org or anything else you want on it.</span><span class="cost">$15</span><span class="state" aria-hidden="true"></span></span></label>
+          <label><input type="checkbox" name="extra" id="extra-film" value="5 digital film photos"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M8 34H112V92H8Z" fill="#bf5700"/><path d="M8 34H112V48H8ZM8 80H112V92H8Z" fill="#000"/><path d="M26 22H58V34H26ZM80 26H98V34H80Z" fill="#8a7d66"/><circle cx="60" cy="63" r="27" fill="#000" stroke="#8a7d66" stroke-width="4"/><circle cx="60" cy="63" r="16" fill="#5b4a8a"/><circle cx="54" cy="57" r="5" fill="#f7ecd6"/><path d="M90 38H104V45H90Z" fill="#f7ecd6"/></svg><b>Digital film photos</b><span>Soft, warm and a little hazy. Shot digitally with a film camera lens.</span><span class="cost">$50 for 5</span><span class="state" aria-hidden="true"></span></span></label>
+          <label><input type="checkbox" name="extra" id="extra-instant" value="10 Fuji Instants"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><g transform="rotate(-10 40 58)"><path d="M12 14H66V96H12Z" fill="#fff" stroke="#8a7d66" stroke-width="2"/><image href="photos/home/dsc00303-2.webp" x="18" y="20" width="42" height="56" preserveAspectRatio="xMidYMid slice"/></g><g transform="rotate(9 80 58)"><path d="M54 14H108V96H54Z" fill="#fff" stroke="#8a7d66" stroke-width="2"/><image href="photos/home/dsc01096.webp" x="60" y="20" width="42" height="56" preserveAspectRatio="xMidYMid slice"/></g></svg><b>Fuji Instants</b><span>Pocket-sized prints, perfect for phone cases, wallets, and pinning to your wall!</span><span class="cost">$50 for 10</span><span class="state" aria-hidden="true"></span></span></label>
+          <label><input type="checkbox" name="extra" id="extra-video" value="cap toss video"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M6 22H114V90H6Z" fill="#000" stroke="#8a7d66" stroke-width="3"/><svg x="12" y="28" width="96" height="56" viewBox="0 12 96 56"><image href="photos/02-caps.svg" width="96" height="120"/></svg><circle cx="60" cy="56" r="19" fill="#f7ecd6"/><path d="M54 46L71 56L54 66Z" fill="#bf5700"/></svg><b>Cap toss video</b><span>Capture the moment with you and your friends!</span><span class="cost">$30</span><span class="state" aria-hidden="true"></span></span></label>
+          <label><input type="checkbox" name="extra" id="extra-bouquet" value="bouquet and sparkling juice"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><g transform="translate(-18 0)"><path d="M60 104L30 52Q60 34 90 52Z" fill="#fff"/><path d="M60 104L90 52Q80 44 68 43Z" fill="#dccba8"/><circle cx="47.3" cy="42.0" r="7.5" fill="#ffb14d"/><circle cx="42.6" cy="50.1" r="7.5" fill="#ffb14d"/><circle cx="33.4" cy="50.1" r="7.5" fill="#ffb14d"/><circle cx="28.7" cy="42.0" r="7.5" fill="#ffb14d"/><circle cx="33.3" cy="33.9" r="7.5" fill="#ffb14d"/><circle cx="42.6" cy="33.9" r="7.5" fill="#ffb14d"/><circle cx="38" cy="42" r="6.0" fill="#bf5700"/><circle cx="91.3" cy="42.0" r="7.5" fill="#e8622a"/><circle cx="86.7" cy="50.1" r="7.5" fill="#e8622a"/><circle cx="77.3" cy="50.1" r="7.5" fill="#e8622a"/><circle cx="72.7" cy="42.0" r="7.5" fill="#e8622a"/><circle cx="77.3" cy="33.9" r="7.5" fill="#e8622a"/><circle cx="86.7" cy="33.9" r="7.5" fill="#e8622a"/><circle cx="82" cy="42" r="6.0" fill="#8a2f00"/><circle cx="69.9" cy="28.0" r="8.0" fill="#fff"/><circle cx="65.0" cy="36.6" r="8.0" fill="#fff"/><circle cx="55.0" cy="36.6" r="8.0" fill="#fff"/><circle cx="50.1" cy="28.0" r="8.0" fill="#fff"/><circle cx="55.0" cy="19.4" r="8.0" fill="#fff"/><circle cx="65.0" cy="19.4" r="8.0" fill="#fff"/><circle cx="60" cy="28" r="6.4" fill="#ffcf5c"/><circle cx="69.3" cy="54.0" r="7.5" fill="#ffb14d"/><circle cx="64.7" cy="62.1" r="7.5" fill="#ffb14d"/><circle cx="55.4" cy="62.1" r="7.5" fill="#ffb14d"/><circle cx="50.7" cy="54.0" r="7.5" fill="#ffb14d"/><circle cx="55.3" cy="45.9" r="7.5" fill="#ffb14d"/><circle cx="64.7" cy="45.9" r="7.5" fill="#ffb14d"/><circle cx="60" cy="54" r="6.0" fill="#bf5700"/></g><path d="M88 14H98V38Q100 50 107 58V104H79V58Q86 50 88 38Z" fill="#3f7a4a"/><path d="M86 8H100V28H86Z" fill="#ffcf5c"/><path d="M79 66H107V88H79Z" fill="#fff"/><circle cx="93" cy="77" r="7" fill="#bf5700"/></svg><b>Bouquet and sparkling juice</b><span>I buy both and bring them along, so all you carry is your cap.</span><span class="cost">$40</span><span class="state" aria-hidden="true"></span></span></label>
+          <label><input type="checkbox" name="extra" id="extra-poster" value="custom poster"><span class="card"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M26 8H94V102H26Z" fill="#bf5700" stroke="#8a7d66" stroke-width="2"/><path d="M60 22L88 33L60 44L32 33Z" fill="#000"/><path d="M46 40V49Q60 57 74 49V40L60 46Z" fill="#000"/><text x="60" y="73" font-family="Shrikhand,serif" font-size="15" text-anchor="middle" fill="#f7ecd6">Your</text><text x="60" y="88" font-family="Shrikhand,serif" font-size="15" text-anchor="middle" fill="#f7ecd6">name</text></svg><b>Custom poster</b><span>Your name, a quote, your major, school, org or anything else you want on it.</span><span class="cost">$15</span><span class="state" aria-hidden="true"></span></span></label>
           </div>
           <label class="says" id="says" for="poster" hidden>What should your poster say?
             <input id="poster" type="text" maxlength="160" placeholder="Name, major, a quote you love" autocomplete="off"></label>
@@ -207,9 +170,9 @@
         </fieldset>
         <div class="pair">
           <label for="what">What’s the occasion?
-            <input id="what" type="text" maxlength="80" placeholder="My graduation, our team photos" autocomplete="off"></label>
+            <input id="what" type="text" maxlength="80" placeholder="My grad pics, my board’s photos" autocomplete="off"></label>
           <label for="when">When?
-            <input id="when" type="text" maxlength="60" placeholder="Graduation weekend" autocomplete="off"></label>
+            <input id="when" type="text" maxlength="60" placeholder="Next weekend" autocomplete="off"></label>
         </div>
       </form>
       <div class="dm">
@@ -225,7 +188,7 @@
 
 <footer>
   <a class="huge" href="https://www.instagram.com/flickedbydhruv" target="_blank" rel="noopener">@flickedbydhruv</a>
-  <p><span>© Dhruv Srivastava</span><a href="mailto:photo@flickedbydhruv.com">photo@flickedbydhruv.com</a><a href="https://dhruv.cloud/">Looking for the engineer Dhruv? dhruv.cloud</a></p>
+  <p><span>© Dhruv Srivastava</span><a href="mailto:photo@flickedbydhruv.com">photo@flickedbydhruv.com</a><a href="https://dhruv.cloud/">Looking for Dhruv’s engineering site? Check out dhruv.cloud!</a></p>
 </footer>
 <script src="js/main.js"></script>
 </body>

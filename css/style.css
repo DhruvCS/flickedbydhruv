@@ -52,28 +52,25 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 .print{position:absolute;inset:0;margin:0;padding:4.5% 4.5% 0;background:var(--creme);color:var(--black);box-shadow:0 0 0 1.5px var(--black);transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg));transition:transform .4s cubic-bezier(.2,1.3,.4,1)}
 .print img{width:100%;aspect-ratio:4/5;object-fit:cover;pointer-events:none}
 .print figcaption{font:clamp(17px,1.8vw,25px)/1.1 var(--show);text-align:center;padding-top:4.5%;white-space:nowrap}
+.pile .print:first-child{z-index:1}
 .print.held{transition:none}
 .print.gone{transition:transform .42s cubic-bezier(.3,.5,.6,1)}
 .next{position:relative;z-index:9;margin-top:-14px;min-height:60px;padding:10px 32px 12px;border:0;border-radius:99px;background:var(--creme);box-shadow:0 0 0 4px var(--black);color:var(--black);font:26px/1 var(--show);cursor:pointer;transform:rotate(-4deg);transition:transform .15s}
 .next:hover{transform:rotate(3deg) scale(1.08)}
 .next:active{transform:scale(.94)}
 
-.sheet{padding:clamp(56px,8vw,112px) var(--gut)}
+.recents{overflow-x:clip;padding:clamp(56px,8vw,112px) var(--gut)}
 .head{display:grid;grid-template-columns:1.3fr 1fr;gap:20px 5vw;align-items:end;margin-bottom:36px}
-.frames{list-style:none;margin:0;padding:34px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 14px;background:var(--creme)}
-.frame{all:unset;box-sizing:border-box;display:block;width:100%;position:relative;cursor:pointer;color:var(--black)}
-.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .2s}
-.frame:hover img{transform:scale(1.025) rotate(-1deg)}
-.frame:focus-visible{outline:3px solid var(--black);outline-offset:4px}
-.num{position:absolute;left:2px;top:calc(100% + 5px);font-size:15px;line-height:1.3;font-weight:700}
-.circle{position:absolute;inset:-5%;width:110%;height:110%;fill:none;stroke:var(--orange);stroke-width:10;stroke-linecap:round;pointer-events:none;z-index:2;overflow:visible;filter:drop-shadow(0 0 2px var(--creme)) drop-shadow(0 0 1px var(--creme))}
-.circle path{vector-effect:none;stroke-width:3.2;stroke-dasharray:1.02;stroke-dashoffset:1.02;opacity:0;transition:stroke-dashoffset .5s ease-out,opacity .01s .5s}
-[aria-pressed=true] .circle path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .5s ease-out}
-[aria-pressed=true] .num{color:#964400}
+.collage{list-style:none;margin:0;padding:0;position:relative;aspect-ratio:1240/1360}
+.collage li{position:absolute;left:var(--x);top:var(--y);width:var(--w);transform:rotate(var(--r));transition:transform .3s cubic-bezier(.2,1.6,.4,1)}
+.collage li:hover{transform:rotate(0deg) scale(1.05);z-index:5}
+.collage img{width:100%}
+.collage .bare{box-shadow:0 0 0 5px var(--black)}
+.collage .print{inset:auto;left:var(--x);top:var(--y);padding:10px 10px 38px;z-index:2}
 
 .packs{padding-top:clamp(56px,8vw,112px)}
 .packs h2,.packs .sub{padding-inline:var(--gut);text-align:center}
-.packs .sub{margin:18px 0 44px;font-size:19px}
+.packs .sub{text-wrap:balance;margin:18px 0 44px;font-size:19px}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .quick,.album,.props,.dm,.huge,footer{--ink:var(--black);--bg:var(--creme)}
 .pack{color:var(--ink);padding:40px clamp(18px,3vw,52px) 52px;display:grid;grid-template-rows:subgrid;grid-row:span 6;gap:18px;justify-items:start}
@@ -155,7 +152,9 @@ footer p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px
   .burst{width:min(112%,560px);left:50%;translate:-50% -52%}
   .pitch{justify-content:center;text-align:center}
   .head,.book .wrap,.pair{grid-template-columns:minmax(0,1fr)}
-  .frames{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut)}
+  .collage{aspect-ratio:358/1400;margin-bottom:22%}
+  .collage li,.collage .print{left:var(--mx);top:var(--my);width:var(--mw);transform:rotate(var(--mr))}
+  .collage .print{padding:7px 7px 24px}
   .dm{position:static}
   .custom{grid-template-columns:minmax(0,1fr)}
   .custom svg{max-width:260px}

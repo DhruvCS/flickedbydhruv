@@ -4,19 +4,8 @@
 
   /* ---------- The pile: drag, tap the button or use the arrow keys ---------- */
   const pile = $('pile'), burst = document.querySelector('.burst');
-  const photos = [...document.querySelectorAll('#frames img')].slice(0, 6);
-  const tilt = [-3, 5, -8, 9, -5, 3];
+  const tilt = [-3, 5, -6, 7, -4, 3, -7, 6];
 
-  pile.replaceChildren(...photos.map(img => {
-    const fig = document.createElement('figure');
-    const copy = img.cloneNode(), cap = document.createElement('figcaption');
-    fig.className = 'print';
-    copy.loading = 'eager';
-    copy.draggable = false;
-    cap.textContent = img.dataset.caption;
-    fig.append(copy, cap);
-    return fig;
-  }));
   let prints = [...pile.children];   // prints[0] is on top
 
   const place = (el, x, y, r) => {
@@ -31,7 +20,7 @@
   });
   settle();
 
-  const flick = (dx = 1, dy = -.25) => {
+  const flick = (dx = 1, dy = -.25, auto = false) => {
     const top = prints.shift();
     prints.push(top);
     const land = () => { top.classList.remove('gone'); settle(); };
@@ -44,14 +33,32 @@
       const far = pile.offsetWidth * 1.25;
       place(top, Math.sign(dx) * far, dy * far, Math.sign(dx) * 32);
       setTimeout(land, 380);
-      burst.classList.remove('pop');
-      burst.getBoundingClientRect();
-      burst.classList.add('pop');
+      if (!auto) {
+        burst.classList.remove('pop');
+        burst.getBoundingClientRect();
+        burst.classList.add('pop');
+      }
     }
-    $('said').textContent = prints[0].querySelector('img').alt;
+    if (!auto) $('said').textContent = prints[0].querySelector('img').alt;
+    wait();
   };
 
-  let drag = null;
+  /* Flicks by itself every 5 seconds. It holds still while someone is using the pile,
+     when the pile is off screen, and for people who ask for reduced motion. */
+  const stage = pile.parentElement;
+  let timer, side = 1, seen = true, drag = null;
+  const wait = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const busy = drag || !seen || document.hidden || calm.matches || stage.matches(':hover') || stage.querySelector(':focus-visible');
+      if (busy) return wait();
+      side = -side;
+      flick(side, -.12, true);
+    }, 5000);
+  };
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: .4 }).observe(pile);
+  wait();
+
   pile.addEventListener('pointerdown', e => {
     if (e.button) return;
     drag = { el: prints[0], x: e.clientX, y: e.clientY, t: e.timeStamp };
@@ -81,12 +88,11 @@
   });
   $('next').addEventListener('click', () => flick());
 
-  /* ---------- Contact sheet and the message that writes itself ---------- */
+  /* ---------- The message that writes itself ---------- */
   const form = $('form');
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
   const write = () => {
     const pack = form.elements.pack.value, what = $('what').value.trim(), when = $('when').value.trim();
-    const loved = [...document.querySelectorAll('.frame[aria-pressed=true]')].map(b => b.dataset.n);
     const out = ['Hi Dhruv! ' + (pack ? `I’d love to book ${pack}.` : 'I’d love to book a shoot. Can you help me choose a package?')];
     const extras = [...form.querySelectorAll('[name=extra]:checked')].map(x => x.value);
     if (extras.length) out.push(`Please add: ${list(extras)}.`);
@@ -95,17 +101,10 @@
     if (poster && $('extra-poster').checked) out.push(`For the poster: ${poster}.`);
     if (what) out.push(`The occasion: ${what}.`);
     if (when) out.push(`When: ${when}.`);
-    if (loved.length) out.push(`I circled ${loved.length > 1 ? 'photos' : 'photo'} ${list(loved)} on your site.`);
     const text = out.join(' ');
     $('msg').textContent = text;
     $('mail').href = 'mailto:' + $('mail').textContent + '?subject=' + encodeURIComponent('Booking a shoot') + '&body=' + encodeURIComponent(text);
   };
-  $('frames').addEventListener('click', e => {
-    const b = e.target.closest('.frame');
-    if (!b) return;
-    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
-    write();
-  });
   document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
     $('pack-' + a.dataset.pick).checked = true;
     write();
