@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio | Flicked by Dhruv</title>
-<meta name="description" content="Landscapes, cars, people and nights out, photographed by Dhruv.">
-<meta name="theme-color" content="#ff9fce">
+<meta name="description" content="Grads, landscapes, cars, people and nights out, photographed by Dhruv.">
+<meta name="theme-color" content="#000000">
 <meta property="og:title" content="Portfolio | Flicked by Dhruv">
-<meta property="og:description" content="Landscapes, cars, people and nights out.">
+<meta property="og:description" content="Grads, landscapes, cars, people and nights out.">
 <meta property="og:image" content="https://flickedbydhruv.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
@@ -29,9 +29,10 @@
 <main id="main">
   <section class="intro">
     <h1>Everything I point my camera at</h1>
-    <p>Big skies, fast cars, good people and late nights. Tap any photo to see it properly. <span class="tbc">Sample drawings, real photos coming</span></p>
+    <p>Proud grads, big skies, fast cars, good people and late nights. Tap any photo to see it properly. <span class="tbc">Sample drawings, real photos coming</span></p>
     <div class="filter" role="group" aria-label="Show">
       <button type="button" data-show="all" aria-pressed="true">Everything</button>
+      <button type="button" data-show="grads" aria-pressed="false">Grads</button>
       <button type="button" data-show="landscapes" aria-pressed="false">Landscapes</button>
       <button type="button" data-show="cars" aria-pressed="false">Cars</button>
       <button type="button" data-show="people" aria-pressed="false">People</button>
@@ -40,19 +41,22 @@
   </section>
 
   <!-- PORTFOLIO: one line per photo. Put files in photos/portfolio and set the real width and height,
-       so wide and tall photos both fit. data-kind is landscapes, cars, people or nights. -->
+       so wide and tall photos both fit. data-kind is grads, landscapes, cars, people or nights. -->
   <ul class="wall" id="wall">
     <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-coast.svg" alt="Red car parked on a coast road at sunset" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="grads"><button type="button"><img src="photos/02-caps.svg" alt="Graduation caps thrown into a sunset sky above raised hands" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-falls.svg" alt="Waterfall dropping into a blue pool between green hills" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-lake.svg" alt="Snow-capped mountains reflected in a still lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="grads"><button type="button"><img src="photos/10-champagne.svg" alt="Graduate in a cap popping a bottle that sprays across the frame" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="people"><button type="button"><img src="photos/01-shades.svg" alt="Laughing person with big curly hair and round mirrored sunglasses" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-night.svg" alt="Purple car with its headlights on in a neon-lit city" width="1200" height="800" loading="lazy"></button></li>
     <li data-kind="nights"><button type="button"><img src="photos/05-gig.svg" alt="Guitarist on stage in coloured lights above a crowd" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="people"><button type="button"><img src="photos/08-jump.svg" alt="Person jumping on a beach in front of the setting sun" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="grads"><button type="button"><img src="photos/09-grad.svg" alt="Smiling graduate in a cap, black gown and orange stole" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-road.svg" alt="Straight desert road running to a low sun between red cliffs" width="1200" height="800" loading="lazy"></button></li>
     <li data-kind="nights"><button type="button"><img src="photos/06-lights.svg" alt="City skyline at night with trails of car lights" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-mirror.svg" alt="Sunset and a road reflected in a car’s side mirror" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="people"><button type="button"><img src="photos/02-caps.svg" alt="Graduation caps thrown into a sunset sky above raised hands" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="grads"><button type="button"><img src="photos/11-bouquet.svg" alt="Graduate in a gown holding a big bunch of orange and white flowers" width="800" height="1000" loading="lazy"></button></li>
     <li data-kind="nights"><button type="button"><img src="photos/03-disco.svg" alt="Mirror ball over a crowd with their arms up" width="800" height="1000" loading="lazy"></button></li>
   </ul>
 

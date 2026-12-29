@@ -13,7 +13,6 @@
   /* Filters. portfolio.html#cars opens straight on the cars. */
   const show = kind => {
     if (!chips.some(c => c.dataset.show === kind)) kind = 'all';
-    document.body.dataset.kind = kind;
     chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.show === kind));
     items.forEach(li => { li.hidden = kind !== 'all' && li.dataset.kind !== kind; });
     shown = items.filter(li => !li.hidden);

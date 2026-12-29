@@ -88,7 +88,9 @@
     const pack = form.elements.pack.value, what = $('what').value.trim(), when = $('when').value.trim();
     const loved = [...document.querySelectorAll('.frame[aria-pressed=true]')].map(b => b.dataset.n);
     const out = ['Hi Dhruv! ' + (pack ? `I’d love to book ${pack}.` : 'I’d love to book a shoot. Can you help me choose a package?')];
-    if (what) out.push(`We’re shooting: ${what}.`);
+    const extras = [...form.querySelectorAll('[name=extra]:checked')].map(x => x.value.replace(/^(Fuji|\w)/, m => m === 'Fuji' ? m : m.toLowerCase()));
+    if (extras.length) out.push(`Please add: ${list(extras)}.`);
+    if (what) out.push(`We’re celebrating: ${what}.`);
     if (when) out.push(`When: ${when}.`);
     if (loved.length) out.push(`I circled ${loved.length > 1 ? 'photos' : 'photo'} ${list(loved)} on your site.`);
     $('msg').textContent = out.join(' ');
