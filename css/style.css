@@ -105,11 +105,12 @@ legend,.pair label{font-weight:700;padding:0}
 .extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
 .extras input{position:absolute;opacity:0}
 .extras label{position:relative;display:grid;cursor:pointer}
-.extras .card{display:grid;grid-template-rows:auto auto 1fr;gap:6px;padding:14px 16px 18px;border:2px solid var(--ink);border-radius:18px;font-size:16px;line-height:1.35}
+.extras .card{display:grid;grid-template-rows:auto auto 1fr auto auto;gap:6px;padding:14px 16px 18px;border:2px solid var(--ink);border-radius:18px;font-size:16px;line-height:1.35}
 .extras .card>svg{width:100%;height:112px;margin-bottom:6px;transition:transform .25s cubic-bezier(.2,1.8,.4,1)}
 .extras label:hover .card>svg{transform:rotate(-4deg) scale(1.06)}
 .extras b{font:400 22px/1.05 var(--show)}
 .extras :checked+.card{background:var(--creme);color:var(--black);border-color:var(--creme)}
+.extras .cost{font-size:19px;font-weight:700}
 .extras .state{align-self:end;font-weight:700;margin-top:4px}
 .extras .state::before{content:"Add it"}
 .extras :checked+.card .state::before{content:"Added"}
@@ -141,7 +142,7 @@ footer p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px
   .head,.book .wrap,.pair{grid-template-columns:minmax(0,1fr)}
   .frames{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut)}
   .trio,.extras{grid-template-columns:minmax(0,1fr)}
-  .extras .card{grid-template:"art name" auto "art text" auto "art state" 1fr/88px minmax(0,1fr);column-gap:16px}
+  .extras .card{grid-template:"art name" auto "art text" auto "art cost" auto "art state" 1fr/88px minmax(0,1fr);column-gap:16px}
   .extras .card>svg{grid-area:art;height:96px;margin:0}
   .pack{grid-template-rows:none;grid-row:auto}
   .pack>svg{max-width:280px}
