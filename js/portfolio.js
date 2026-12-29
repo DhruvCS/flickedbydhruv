@@ -14,7 +14,7 @@
   const show = kind => {
     if (!chips.some(c => c.dataset.show === kind)) kind = 'all';
     chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.show === kind));
-    items.forEach(li => { li.hidden = kind !== 'all' && li.dataset.kind !== kind; });
+    items.forEach(li => { li.hidden = kind !== 'all' && !li.dataset.kind.split(' ').includes(kind); });
     shown = items.filter(li => !li.hidden);
   };
   const fromHash = () => { if (location.hash !== '#main') show(location.hash.slice(1)); };
@@ -29,7 +29,10 @@
   const go = (n, dir) => {
     at = (n + shown.length) % shown.length;
     const img = shown[at].querySelector('img');
-    big.src = img.src;
+    big.src = img.src;                 // the small copy shows at once
+    const full = new Image();          // the big one takes over when it has loaded
+    full.onload = () => { if (shown[at].querySelector('img') === img) big.src = full.src; };
+    full.src = img.dataset.full;
     big.alt = img.alt;
     big.style.setProperty('--dir', dir);
     big.classList.remove('in');

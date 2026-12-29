@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio | Flicked by Dhruv</title>
-<meta name="description" content="Grads, landscapes, cars, people and nights out, photographed by Dhruv.">
+<meta name="description" content="Grads, events, landscapes, cars, people and nights out, photographed by Dhruv.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Portfolio | Flicked by Dhruv">
-<meta property="og:description" content="Grads, landscapes, cars, people and nights out.">
+<meta property="og:description" content="Grads, events, landscapes, cars, people and nights out.">
 <meta property="og:image" content="https://flickedbydhruv.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
@@ -29,10 +29,11 @@
 <main id="main">
   <section class="intro">
     <h1>Everything I point my camera at</h1>
-    <p>Proud grads, big skies, fast cars, good people and late nights. Tap any photo to see it properly. <span class="tbc">Sample drawings, real photos coming</span></p>
+    <p>Proud grads, packed events, big skies, fast cars, good people and late nights. Tap any photo to see it properly.</p>
     <div class="filter" role="group" aria-label="Show">
       <button type="button" data-show="all" aria-pressed="true">Everything</button>
       <button type="button" data-show="grads" aria-pressed="false">Grads</button>
+      <button type="button" data-show="events" aria-pressed="false">Events</button>
       <button type="button" data-show="landscapes" aria-pressed="false">Landscapes</button>
       <button type="button" data-show="cars" aria-pressed="false">Cars</button>
       <button type="button" data-show="people" aria-pressed="false">People</button>
@@ -40,24 +41,43 @@
     </div>
   </section>
 
-  <!-- PORTFOLIO: one line per photo. Put files in photos/portfolio and set the real width and height,
-       so wide and tall photos both fit. data-kind is grads, landscapes, cars, people or nights. -->
+  <!-- PORTFOLIO: one line per photo, kept in a mixed order. src is the small copy (1200px), data-full the big one (2200px).
+       Set the small copy's real width and height. data-kind takes one or more of: grads events landscapes cars people nights -->
   <ul class="wall" id="wall">
-    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-coast.svg" alt="Red car parked on a coast road at sunset" width="1200" height="800" loading="lazy"></button></li>
-    <li data-kind="grads"><button type="button"><img src="photos/02-caps.svg" alt="Graduation caps thrown into a sunset sky above raised hands" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-falls.svg" alt="Waterfall dropping into a blue pool between green hills" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-lake.svg" alt="Snow-capped mountains reflected in a still lake" width="1200" height="800" loading="lazy"></button></li>
-    <li data-kind="grads"><button type="button"><img src="photos/10-champagne.svg" alt="Graduate in a cap popping a bottle that sprays across the frame" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="people"><button type="button"><img src="photos/01-shades.svg" alt="Laughing person with big curly hair and round mirrored sunglasses" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-night.svg" alt="Purple car with its headlights on in a neon-lit city" width="1200" height="800" loading="lazy"></button></li>
-    <li data-kind="nights"><button type="button"><img src="photos/05-gig.svg" alt="Guitarist on stage in coloured lights above a crowd" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="people"><button type="button"><img src="photos/08-jump.svg" alt="Person jumping on a beach in front of the setting sun" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="grads"><button type="button"><img src="photos/09-grad.svg" alt="Smiling graduate in a cap, black gown and orange stole" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/landscape-road.svg" alt="Straight desert road running to a low sun between red cliffs" width="1200" height="800" loading="lazy"></button></li>
-    <li data-kind="nights"><button type="button"><img src="photos/06-lights.svg" alt="City skyline at night with trails of car lights" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="cars"><button type="button"><img src="photos/portfolio/car-mirror.svg" alt="Sunset and a road reflected in a car’s side mirror" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="grads"><button type="button"><img src="photos/11-bouquet.svg" alt="Graduate in a gown holding a big bunch of orange and white flowers" width="800" height="1000" loading="lazy"></button></li>
-    <li data-kind="nights"><button type="button"><img src="photos/03-disco.svg" alt="Mirror ball over a crowd with their arms up" width="800" height="1000" loading="lazy"></button></li>
+    <li data-kind="grads people"><button type="button"><img src="photos/portfolio/dsc00303-2.webp" data-full="photos/portfolio/full/dsc00303-2.webp" alt="Graduate in a red dress and white stole in front of a fountain and the UT Tower" width="675" height="1200" loading="lazy"></button></li>
+    <li data-kind="cars events"><button type="button"><img src="photos/portfolio/dsc5021.webp" data-full="photos/portfolio/full/dsc5021.webp" alt="Red Honda NSX with a carbon bonnet and white wheels at a car show" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes people"><button type="button"><img src="photos/portfolio/dsc6136.webp" data-full="photos/portfolio/full/dsc6136.webp" alt="Person sitting on the edge of a cliff above the Grand Canyon" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc8404.webp" data-full="photos/portfolio/full/dsc8404.webp" alt="Four friends in bright lehengas in front of gold and red drapes" width="800" height="1200" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/dsc9697.webp" data-full="photos/portfolio/full/dsc9697.webp" alt="Portrait of a woman with long dark hair by the lake with the Austin skyline behind" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/dsc5447.webp" data-full="photos/portfolio/full/dsc5447.webp" alt="Turquoise cove and a winding coast road seen from under a tree" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc8370.webp" data-full="photos/portfolio/full/dsc8370.webp" alt="Dancers in kurtas mid-move on a stage lit in orange" width="800" height="1200" loading="lazy"></button></li>
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/dsc9471.webp" data-full="photos/portfolio/full/dsc9471.webp" alt="White Lotus sports car from behind under a heavy grey sky" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people events"><button type="button"><img src="photos/portfolio/dsc9853.webp" data-full="photos/portfolio/full/dsc9853.webp" alt="Three friends in brown formalwear by the lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="nights people"><button type="button"><img src="photos/portfolio/dsc9437.webp" data-full="photos/portfolio/full/dsc9437.webp" alt="Two friends grinning in jackets on a night out" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/dsc5786.webp" data-full="photos/portfolio/full/dsc5786.webp" alt="Beach, pier and Ferris wheel seen through an amber lens" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc8410.webp" data-full="photos/portfolio/full/dsc8410.webp" alt="Two friends smiling, one in a pale blue kurta and one in deep pink" width="800" height="1200" loading="lazy"></button></li>
+    <li data-kind="cars people"><button type="button"><img src="photos/portfolio/dsc9505.webp" data-full="photos/portfolio/full/dsc9505.webp" alt="Man in sunglasses leaning on the back of a white Lotus" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/tss-officer-board-hookem.webp" data-full="photos/portfolio/full/tss-officer-board-hookem.webp" alt="Five students in black making the hook ’em sign in front of a green door" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/dsc4442.webp" data-full="photos/portfolio/full/dsc4442.webp" alt="Dark sea cliffs and rock islands on a hazy day" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events nights"><button type="button"><img src="photos/portfolio/dsc6825.webp" data-full="photos/portfolio/full/dsc6825.webp" alt="Friends dressed in black at a birthday party" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="grads people"><button type="button"><img src="photos/portfolio/dsc00352-2.webp" data-full="photos/portfolio/full/dsc00352-2.webp" alt="Graduate standing on the edge of a fountain with the UT Tower behind" width="1200" height="675" loading="lazy"></button></li>
+    <li data-kind="cars events"><button type="button"><img src="photos/portfolio/dsc5007.webp" data-full="photos/portfolio/full/dsc5007.webp" alt="Steering wheel and curved screens inside a BMW" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events"><button type="button"><img src="photos/portfolio/dsc8300.webp" data-full="photos/portfolio/full/dsc8300.webp" alt="Dancers in long skirts on stage in front of tall windows and a watching crowd" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/dsc9790.webp" data-full="photos/portfolio/full/dsc9790.webp" alt="Smiling woman in a brown top by the lake in autumn" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes people"><button type="button"><img src="photos/portfolio/dsc5479.webp" data-full="photos/portfolio/full/dsc5479.webp" alt="People strolling down a seaside street lined with palm trees" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/dsc9455.webp" data-full="photos/portfolio/full/dsc9455.webp" alt="Tan leather interior and manual gear stick of a Lotus" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people events"><button type="button"><img src="photos/portfolio/dsc9704.webp" data-full="photos/portfolio/full/dsc9704.webp" alt="Six friends in brown and white formalwear by the lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/dsc5343.webp" data-full="photos/portfolio/full/dsc5343.webp" alt="White flowers and trees in front of a stone archway in evening sun" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc8419.webp" data-full="photos/portfolio/full/dsc8419.webp" alt="Group of friends in kurtas in front of gold drapes" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="cars"><button type="button"><img src="photos/portfolio/dsc9509.webp" data-full="photos/portfolio/full/dsc9509.webp" alt="White Lotus side on in an empty car park" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/dsc9838.webp" data-full="photos/portfolio/full/dsc9838.webp" alt="Smiling man in a dark suit and rust-coloured tie by the lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="nights people"><button type="button"><img src="photos/portfolio/dsc9434.webp" data-full="photos/portfolio/full/dsc9434.webp" alt="Five friends lit by the flash on a dark field" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people landscapes"><button type="button"><img src="photos/portfolio/dsc5348.webp" data-full="photos/portfolio/full/dsc5348.webp" alt="Person walking away down a wide path lined with trees" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/dsc9014.webp" data-full="photos/portfolio/full/dsc9014.webp" alt="Two friends making heart shapes with their hands" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc9749.webp" data-full="photos/portfolio/full/dsc9749.webp" alt="Large group in brown, white and blue formalwear by the lake" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="landscapes"><button type="button"><img src="photos/portfolio/dsc5350.webp" data-full="photos/portfolio/full/dsc5350.webp" alt="Modern building glowing behind tall trees" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="events people"><button type="button"><img src="photos/portfolio/dsc8561.webp" data-full="photos/portfolio/full/dsc8561.webp" alt="Eighteen friends in kurtas and shirts posing in two rows" width="1200" height="800" loading="lazy"></button></li>
+    <li data-kind="people"><button type="button"><img src="photos/portfolio/tss-research-team.webp" data-full="photos/portfolio/full/tss-research-team.webp" alt="Ten students in black formalwear standing in a line in front of a green door" width="1200" height="800" loading="lazy"></button></li>
   </ul>
 
   <section class="nudge">
@@ -67,7 +87,7 @@
 </main>
 
 <dialog id="viewer" aria-label="Photo viewer">
-  <img id="big" src="photos/portfolio/car-coast.svg" alt="">
+  <img id="big" src="photos/portfolio/dsc5021.webp" alt="">
   <div class="tools">
     <button type="button" id="prev">Back</button>
     <button type="button" id="fwd">Flick on</button>

@@ -6,10 +6,8 @@ To see it locally, run `python3 -m http.server` in this folder and open http://l
 
 ## Changing things
 
-The one thing still to fill in is the photos. Their note has a dashed outline on the page and `class="tbc"` in `index.html`; delete it once the real ones are in.
-
-- **Photos:** the drawings in `photos/` are stand-ins. Add real files (portrait 4:5, about 1200×1500, JPEG or WebP), then change `src`, `alt` and `data-caption` in the contact sheet in `index.html`. The first six also fill the pile at the top. The first photo is repeated in the hero, and the package artwork uses a few too, so search for `photos/` to catch them all.
-- **Portfolio:** `portfolio.html` has one line per photo. Put files in `photos/portfolio/`, set the real `width` and `height`, and set `data-kind` to `grads`, `landscapes`, `cars`, `people` or `nights`. To add a new kind, add a button to the `filter` group too.
+- **Home page photos:** `photos/home/` holds 4:5 crops (960×1200 WebP) for the contact sheet. The first six also fill the pile at the top, and some appear in the package artwork, so search for `photos/home/` when swapping one.
+- **Portfolio:** `portfolio.html` has one line per photo. Small copies (1200px) go in `photos/portfolio/` and big ones (2200px) in `photos/portfolio/full/`. Set the small copy's real `width` and `height`, and give `data-kind` one or more of `grads`, `events`, `landscapes`, `cars`, `people`, `nights`. To add a new kind, add a button to the `filter` group too. Strip location data from photos before adding them, because this repository is public.
 - **Packages:** names, contents and prices live in the `packages` section. If you rename one, rename it in the booking form as well (`name="pack"`).
 - **Add-ons:** the extras in the booking form (`name="extra"`). Each price is written twice, on the card and in the `value` that goes in the message. The cap toss video has no price yet.
 - **Props:** the bring-your-own list is in the `props` section.

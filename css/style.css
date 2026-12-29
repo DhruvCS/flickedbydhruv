@@ -31,8 +31,6 @@ a{color:inherit}
 .btn.small{min-height:44px;padding:8px 18px;font-size:16px}
 .ig{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;flex:none}
 .ig .dot{fill:currentColor;stroke:none}
-/* Marks every placeholder on the site. Delete the span once the real thing is in. */
-.tbc{display:inline-block;border:2px dashed currentColor;border-radius:8px;padding:1px 9px;font-size:15px;font-weight:600}
 
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--gut);position:relative;z-index:5}
 .mark{font:26px/1 var(--show);text-decoration:none}
@@ -62,7 +60,6 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 
 .sheet{padding:clamp(56px,8vw,112px) var(--gut)}
 .head{display:grid;grid-template-columns:1.3fr 1fr;gap:20px 5vw;align-items:end;margin-bottom:36px}
-.head .tbc{margin-top:8px}
 .frames{list-style:none;margin:0;padding:34px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 14px;background:var(--creme)}
 .frame{all:unset;box-sizing:border-box;display:block;width:100%;position:relative;cursor:pointer;color:var(--black)}
 .frame img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .2s}
@@ -183,7 +180,7 @@ nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-
 .filter button:hover{transform:rotate(-2deg) scale(1.05)}
 .filter [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 /* Rows fill the width whatever shape the photos are; --a is width divided by height. */
-.wall{list-style:none;margin:0;padding:0 var(--gut);display:flex;flex-wrap:wrap;gap:14px;--row:clamp(200px,27vw,380px)}
+.wall{list-style:none;margin:0;padding:0 var(--gut);display:flex;flex-wrap:wrap;gap:14px;--row:clamp(170px,19vw,360px)}
 .wall li{flex:calc(var(--a,1.5)*10) 1 calc(var(--a,1.5)*var(--row));max-width:calc(var(--a,1.5)*var(--row)*1.6)}
 .wall li[hidden]{display:none}
 .wall button{all:unset;display:block;width:100%;cursor:zoom-in;overflow:hidden}
