@@ -12,6 +12,7 @@ The one thing still to fill in is the photos. Their note has a dashed outline on
 - **Portfolio:** `portfolio.html` has one line per photo. Put files in `photos/portfolio/`, set the real `width` and `height`, and set `data-kind` to `grads`, `landscapes`, `cars`, `people` or `nights`. To add a new kind, add a button to the `filter` group too.
 - **Packages:** names, contents and prices live in the `packages` section. If you rename one, rename it in the booking form as well (`name="pack"`).
 - **Add-ons:** the extras in the booking form (`name="extra"`). Each price is written twice, on the card and in the `value` that goes in the message. The cap toss video has no price yet.
+- **Props:** the bring-your-own list is in the `props` section.
 - **Booking:** visitors write a message on the page, copy it and send it by Instagram DM. Nothing is stored or sent by the site.
 
 ## Files
