@@ -87,7 +87,7 @@ h1{grid-area:title;font-size:clamp(54px,9.2vw,142px);line-height:.92;align-self:
 
 .custom{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) auto;gap:20px 4vw;align-items:center;max-width:1240px;margin:auto;padding:clamp(40px,5vw,72px) var(--gut)}
 .custom h3{font-size:clamp(32px,3.8vw,54px);margin-bottom:14px}
-.custom div>p:not(.price){font-size:19px;max-width:32em}
+.custom div>p{font-size:19px;max-width:32em}
 .deal{display:grid;gap:14px;justify-items:start}
 
 .props{background:var(--creme);color:var(--ink);padding:clamp(56px,8vw,112px) 0 0}
